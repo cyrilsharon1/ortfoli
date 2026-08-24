@@ -1,0 +1,333 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #f5f1e8;
+    color: #2b1710;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+header{
+    background-color: #f5f1e8;
+    width: 100%;
+    height: 40px;
+    padding: 20px 0 0 0;
+    align-items: center;
+}
+.nav-bar{
+    display: inline;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+.nav-bar h1{
+    margin: 15px 600px 0 10px;
+    text-align: center;
+    display: inline;
+    font-weight: lighter;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.nav-bar ul{
+    display: inline;
+    list-style: none;
+    gap: 30px;
+    padding: 0;
+    margin: 0;
+}
+.nav-bar li{
+    display: inline;
+    margin: 0 30px 0 0;
+    font-size: 18px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+nav a{
+    text-decoration: none;
+}
+
+
+/*HOME*/
+#home{
+    background: url(bg.avif);
+    background-blend-mode: darken;
+    background-color: rgba(0, 0, 0, 0.7);
+    height: 85vh;
+    object-fit: contain;
+    text-align: center;
+    color: #2b1710;
+    margin-bottom: -20px;
+}
+.container{
+    margin: 10px;
+    padding: 130px 0 0 0;
+}
+.container h2{
+    margin: 5px 0 -5px 0;
+    font-size: 40px;
+}
+.container p{
+    padding: 0 0 60px 0;
+    font-size: 18px;
+}
+
+
+/*ABOUT ME*/
+#about{
+    background-color: #f5f1e8;
+    padding: 20px 0 30px 100px;
+    display: flex;
+}
+#about h2{
+    font-size: 25px;
+}
+#about p{
+    margin: -15px 0 0 0;
+    font-size: 17px;
+}
+.abt {
+    margin-right: 200px;
+}
+.skills{
+    margin-left: 150px;
+}
+.skills h3{
+    font-size: 25px;
+}
+.skills ul{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    padding: 0;
+}
+.skills li{
+    list-style: none;
+}
+.progress{
+    width: 100%;
+    height: 6px;
+    background: #ddd;
+    border-radius: 10px;
+    margin-top: 8px;
+}
+.progress-bar{
+    height: 100%;
+    background: black;
+    border-radius: 10px;
+}
+.html{
+    width: 90%;
+}
+.css{
+    width: 80%;
+}
+.javascript{
+    width: 50%;
+}
+.wedesign{
+    width: 100%;
+}
+
+/*Work section*/
+
+#my-work {
+    background-color: #2b1710;
+    color: white;
+    padding: 60px;
+}
+
+.work-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.work-header p {
+    color: #c89b6d;
+    letter-spacing: 3px;
+}
+
+.work-header h2 {
+    font-size: 40px;
+}
+
+.work-header span {
+    display: block;
+    width: 50px;
+    height: 3px;
+    background-color: #c89b6d;
+    margin: auto;
+}
+
+.projects {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+
+.project {
+    background-color: #3a2118;
+    width: 30%;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #5a3729;
+}
+
+.project-number {
+    color: #c89b6d;
+}
+
+.project h3 {
+    font-size: 22px;
+}
+
+.project p {
+    color: #d8c9c2;
+    line-height: 1.6;
+}
+
+.project a {
+    color: #c89b6d;
+    text-decoration: none;
+}
+
+
+
+
+
+/*Resume*/
+
+#resume {
+    background-color: #f5f1e8;
+    color: #2b1710;
+    padding: 60px;
+    text-align: center;
+}
+
+.resume-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.resume-header p {
+    color: #c89b6d;
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+.resume-header h2 {
+    font-size: 40px;
+    margin: 10px 0;
+    color: #2b1710;
+    text-align: center;
+}
+
+.resume-header span {
+    display: block;
+    width: 50px;
+    height: 3px;
+    background-color: #c89b6d;
+    margin: 15px auto;
+}
+
+table {
+    width: 90%;
+    margin: 40px auto;
+    border-collapse: collapse;
+    background-color: #fffdf8;
+}
+
+th,
+td {
+    padding: 20px;
+    text-align: left;
+    border-bottom: 1px solid #ddd2c5;
+}
+
+th {
+    color: #8b5e3c;
+    font-size: 18px;
+}
+
+td {
+    color: #3d3028;
+}
+
+#contact {
+    background-color: #2b1710;
+    color: white;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.contact-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.contact-header p {
+    color: #c89b6d;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.contact-header h2 {
+    font-size: 40px;
+    color: white;
+    margin: 10px 0;
+}
+
+.contact-header span {
+    display: block;
+    width: 50px;
+    height: 3px;
+    background-color: #c89b6d;
+    margin: 15px auto;
+}
+
+form {
+    width: 60%;
+    margin: auto;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: white;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 20px;
+    border: 1px solid #5a3729;
+    background-color: #3a2118;
+    color: white;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+button {
+    background-color: #c89b6d;
+    color: #2b1710;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: white;
+}
+
+/* Footer */
+footer {
+    background-color: #2b1710;
+    color: #d8c9c2;
+    text-align: center;
+    padding: 20px;
+}
